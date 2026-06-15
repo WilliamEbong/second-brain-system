@@ -1,0 +1,38 @@
+# --- Personal content (never commit) ---
+# Ignore the CONTENTS of these folders but keep the folders themselves
+# (each tracked via its .gitkeep). This preserves the template structure
+# while ensuring no future personal notes are ever committed.
+
+wiki/*
+!wiki/.gitkeep
+
+private/*
+!private/.gitkeep
+
+raw/*
+!raw/.gitkeep
+!raw/archive/
+raw/archive/*
+!raw/archive/.gitkeep
+
+instructions/*
+!instructions/.gitkeep
+
+lists/*
+!lists/.gitkeep
+
+sources/*
+!sources/.gitkeep
+
+# --- Generated / feeder notes ---
+capture-*.md
+agent-*.md
+
+# --- Per-vault session state (regenerated locally) ---
+.claude/settings.local.json
+
+# --- Editor / OS cruft ---
+.obsidian/workspace*
+.obsidian/cache
+.DS_Store
+Thumbs.db

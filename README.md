@@ -134,6 +134,12 @@ output at `raw/`, give voice/agent dumps a recognizable filename (e.g.
 `capture-*.md`), and the next `/ingest` will classify and compile it. The single
 maintainer remains the only writer of the wiki.
 
+For a concrete example, see
+[**video-to-notes**](https://github.com/WilliamEbong/video-to-notes) — a
+companion project that turns videos into notes and deposits them into `raw/` for
+the maintainer to compile. It's an optional illustration of the feeder pattern,
+not a requirement: any tool that writes only to `raw/` works the same way.
+
 ### How to add a project vault from the template
 Project knowledge lives in its own spoke vault stamped from `_template/`:
 1. Copy `_template/` to a new location (or subfolder) for the project.
